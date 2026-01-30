@@ -1,5 +1,7 @@
 # skill-security-audit
 
+[中文文档](./README.zh-CN.md)
+
 Static security scanner for Claude Code Skills. Detects malicious code, prompt injection, supply chain risks, and privilege abuse before you install.
 
 - **25 detection rules** across 5 layers
@@ -21,12 +23,10 @@ npx skills add https://github.com/zweihku/skill-security-audit
 Clone into your Claude Code skills directory:
 
 ```bash
+# Global install
 git clone https://github.com/zweihku/skill-security-audit.git ~/.claude/skills/skill-security-audit
-```
 
-Or for project-level:
-
-```bash
+# Project-level install
 git clone https://github.com/zweihku/skill-security-audit.git .claude/skills/skill-security-audit
 ```
 
@@ -35,27 +35,27 @@ git clone https://github.com/zweihku/skill-security-audit.git .claude/skills/ski
 In Claude Code, say any of:
 
 ```
-扫描 skill
 audit skill
-检查所有已安装的 skills
+scan all installed skills
+generate skill monitoring config
 ```
 
 ### Audit a single skill
 
 ```
-审计 ~/.claude/skills/some-skill/
+audit ~/.claude/skills/some-skill/
 ```
 
 ### Scan all installed skills
 
 ```
-检查所有已安装的 skills
+scan all installed skills
 ```
 
 ### Generate monitoring config
 
 ```
-生成 skill 监控配置
+generate monitoring config for this skill
 ```
 
 ## 5-Layer Scanning
@@ -78,7 +78,7 @@ audit skill
 | **D** | 30-49 | High risk, not recommended |
 | **F** | 0-29 | Dangerous, do not use |
 
-Any CRITICAL finding → automatic F.
+Any CRITICAL finding results in an automatic F rating.
 
 ## Test Fixtures
 
